@@ -26,6 +26,8 @@ You can find badguys (aka enemies) in the scenes_and_sripts/creatures/badguy/ fo
 
 You can add new TileMapLayers by duplicating an already existing one. Make sure to delete any tiles that are duplicated from the already existing one if you don't need those tiles.
 
+You can add scripting blocks (from the level folder in objects). Do not use the worldmap scripting block (when it's added). You can read more about scripting blocks on the scripting page.
+
 ## Setting Up Your Worldmap
 In your new world's folder, find the worldmap scene. The root node has the same settings as the template level's root node so I'm not explaining those again.
 
