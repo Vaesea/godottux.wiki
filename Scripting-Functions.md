@@ -13,6 +13,11 @@ These are for every enemy.
 ## set_scripted_spawn_direction(dir:bool)
 If dir is false, sets direction to left / -1. If dir is true, sets direction to right / 1.
 
+# Spiky
+These are for Spikys.
+## set_sleeping()
+Sets sleeping variable of Spiky to true. Useful for spawning Sleeping Spikys.
+
 # Tux
 These are for Tux. Some stuff like grow() may be added later as variables.
 ## grow(powerup:String)
