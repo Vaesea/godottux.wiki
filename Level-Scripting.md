@@ -135,10 +135,10 @@ Same as String Argument
 Same as Bool Argument
 
 # Sound
-Allows you to... not play music, but allows you to play sounds.
+Allows you to play music and sounds!
 
 ## Play Music
-Does nothing right now.
+Plays the music in the Music to Play variable.
 
 ## Play Sound
 Plays the sound in the Sound to Play variable.
