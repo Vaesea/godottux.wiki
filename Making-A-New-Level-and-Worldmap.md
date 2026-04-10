@@ -1,7 +1,9 @@
+This page is outdated! I'd recommend waiting until release if you want to make a new level.
+
 # Making A New Level and Worldmap
 Since there's no level editor yet, you'll need to use the TilemapLayers and the object scenes using Godot itself.
 
-## Setting Up Your Worldmap
+## Setting Up Your Level
 Use Godot's FileSystem to duplicate the template folder. Name the new folder whatever you want.
 
 Now, go to your new world's folder, and go to the template_level.tscn file. You can change the name of the root node to whatever you want. On that root node, you'll see a level name, level creator, license, level note, level width and level height. You can ignore the level name, creator, license and note as those currently don't affect anything. However, you should change the level width and level height if you're gonna be making a long or tall level. There currently isn't a way to see the level's limits yet, but level height goes up and level width goes right.
