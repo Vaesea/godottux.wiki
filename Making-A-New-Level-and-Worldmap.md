@@ -1,23 +1,27 @@
-This page is outdated! I'd recommend waiting until release if you want to make a new level.
+This isn't outdated for beta 1, but it may be outdated for future versions. I'll update this text with each release.
 
 # Making A New Level and Worldmap
 Since there's no level editor yet, you'll need to use the TilemapLayers and the object scenes using Godot itself.
 
 ## Setting Up Your Level
-Use Godot's FileSystem to duplicate the template folder. Name the new folder whatever you want.
+Use Godot's FileSystem thing (it should be to the left of your screen in godot) to duplicate the template folder in the levels folder. Name the new folder whatever you want. You can delete the other levels and worldmaps if you want, just make sure your menu sends the player to the correct scene, which should be your worldmap scene or a scene that sends your player there.
 
-Now, go to your new world's folder, and go to the template_level.tscn file. You can change the name of the root node to whatever you want. On that root node, you'll see a level name, level creator, license, level note, level width and level height. You can ignore the level name, creator, license and note as those currently don't affect anything. However, you should change the level width and level height if you're gonna be making a long or tall level. There currently isn't a way to see the level's limits yet, but level height goes up and level width goes right.
+Now, go to your new world's folder, and go to the template_level.tscn file in the template_level folder. You can change the name of the root node to whatever you want. On that root node, you'll see a level name, level creator, license and level note. You should change those, but you could also choose not to.
+
+If you go into the main node in your level scene, you should be in the main sector in the sectors folder of your level's folder. If you're not, change the main node to that scene.
+
+In that main node, you should see a level width and level height. Level width can be changed to anything you want without any worry, however, level height adds to a level height of 19 tiles, so if you make your level height 10, it'd be 19 + 10, which is 29. There's also a sector name, if you make a new sector, change it's name to something other than main. If you enable snowing or cloudy, add the snow particle scene or cloud particle scene to your sector, but not under the Misc node. You can change the song that plays, and the level done music, however, you'll need to change the "wait to end level" variable if you change the level done music if you want the new song to fit when the player reaches the goal.
 
 You may see the background nodes in the misc node, and they're templates. Here's a small tip, you can select multiple Sprite2Ds and change the image of all of them at once. This is very useful for the "Background" node, not the BackgroundAllDirections node or the Gradient node.
 
-You can change the music of the level using the Music node, which is an AudioStreamPlayer. I might move the ability to change music to the root node's settings at some point, as I want to make the music be "global".
+Do not delete the Tux node in the actual level scene, if you do, the level won't work.
 
-Do not delete the Tux node. The Goal node can be deleted but you may wanna keep it if you want the player to be able to win the level normally. You can resize the goal node using the scale mode / tool that Godot has.
-
-In the TileMapLayers, there's already a tileset. You should know how to edit tilesets if you know how to use Godot.
+In the sector scene(s), there's some TileMapLayers, and in the TileMapLayers, there's already a tileset. You should know how to edit tilesets if you know how to use Godot.
 
 ### Advanced
-Do you think you need to edit the level script? Well detach the already-existing script and make your own script. Make sure to change the extends line to "extends Level" or whatever the class_name of the main level script is (it's Level at the time of writing this) and add whatever you need. Make sure to use the super() function if you're overriding the level's functions.
+Do you think you need to edit the level script? Well detach the already-existing script of the level scene and make your own script. Make sure to change the extends line to "extends Level" or whatever the class_name of the main level script is (it's Level at the time of writing this) and add whatever you need. Make sure to use the super() function if you're overriding the level's functions.
+
+You can also do this for the sector script on the sector(s).
 
 ## Building Your Level
 You can use the TileMapLayers to start drawing the tiles. Be aware that there's no autotiling yet, so unfortunately, you're gonna have to deal with the worst part of old SuperTux versions, which is having no autotiling.
@@ -46,6 +50,6 @@ You may need to check the Tileset file (using the tileset menu to the left of th
 
 Worldmaps don't work the same as SuperTux's worldmaps. You'll understand if you play the game (they're more RPG-like) so path tiles may not really matter that much unless you intend to make worldmaps work like SuperTux's worldmaps.
 
-Water paths are visible in-game unfortunately. This may be a good or bad thing depending on what you're trying to do.
+Water paths are visible in-game unfortunately. This may be a good or bad thing depending on what you're trying to do, but if it's a bad thing, you can cover them using water in the decorations layer or another layer that's in front of the main layer.
 
 For teleporters, you can actually make them send Tux to things like the main menu.
