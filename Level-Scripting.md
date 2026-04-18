@@ -144,7 +144,7 @@ Plays the music in the Music to Play variable.
 Plays the sound in the Sound to Play variable.
 
 ## Music to Play
-Will be used for Play Music.
+Set this to a .ogg or .wav sound.
 
 ## Sound to Play
 Set this to a .ogg or .wav sound. You could play music through here but I don't recommend it.
@@ -162,4 +162,4 @@ If true, sets Game Window position to Where Move Game Window. Doesn't allow you 
 Where the game window is moved to if Move Game Window is true.
 
 ## Set Borderless
-Probably the most evil one out of all of these. Removes the Game Windoow's borders. This includes the window name and X button. You can go into the taskbar and close the game through there. Good for scaring people.
+Probably the most evil one out of all of these. Removes the Game Windoow's borders. This includes the window name and X button. You can go into the taskbar and close the game through there. Good for scaring people, but will likely be removed before release.
